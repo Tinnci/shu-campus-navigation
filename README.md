@@ -202,7 +202,7 @@ flutter run
 4. 创建 Pull Request
 
 ### 许可证
-MIT License
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
 ## 注意事项
 - 首次运行前确保已安装所有依赖
 - 确保 assets 目录下的地图资源文件完整
